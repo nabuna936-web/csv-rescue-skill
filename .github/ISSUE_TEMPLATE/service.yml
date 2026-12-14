@@ -1,0 +1,26 @@
+name: Skill 定制服务咨询
+description: 咨询工作流适配、报告模板、安装或数据格式兼容
+title: "[Skill 定制] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢你的咨询。此处内容可能公开，请勿上传账号密码、API Key、真实客户数据或私人日志。
+        请使用合成样本。报价、交付与售后由双方另行约定，提交表单不会产生订单。
+  - type: textarea
+    id: goal
+    attributes:
+      label: 希望解决什么问题？
+      description: 描述使用场景、希望的输入和结果。
+    validations:
+      required: true
+  - type: textarea
+    id: sample
+    attributes:
+      label: 合成样例或功能清单
+      description: 不需要上传私人数据。
+  - type: textarea
+    id: delivery
+    attributes:
+      label: 交付形式与期望时间
+

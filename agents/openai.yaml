@@ -1,0 +1,5 @@
+interface:
+  display_name: "CSV 表格急救员"
+  short_description: "诊断中文 CSV 编码、重复和空白，保留逐行改动与金额校验，避免误改编号"
+  default_prompt: "使用 $csv-rescue-skill，先检查这份 CSV，保留订单编号和手机号，按我的目标清理空白与重复，并解释金额变化。"
+

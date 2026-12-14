@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+build/
+dist/
+out/
+outputs/
+reports/
+*.zip
+.env*
+*.pem
+*.key
+auth.json
+

@@ -1,0 +1,5 @@
+{"source_record": 2, "action": "edit", "before": ["000101", "013800000001", " 示例甲 ", "12.10", " 普通订单 "], "after": ["000101", "013800000001", "示例甲", "12.10", "普通订单"]}
+{"source_record": 4, "action": "deduplicate", "before": ["000102", "013800000002", "示例乙", "3.20", "重复示例"]}
+{"source_record": 5, "action": "drop_empty", "before": ["", "", "", "", ""]}
+{"source_record": 6, "action": "edit", "before": ["000103", "013800000003", "示例丙", "8.00", "=1+1"], "after": ["000103", "013800000003", "示例丙", "8.00", "'=1+1"]}
+{"source_record": 7, "action": "drop_empty", "before": []}

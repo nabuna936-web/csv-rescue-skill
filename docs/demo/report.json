@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "mode": "clean",
+  "source_name": "orders.csv",
+  "source_sha256": "1a68b5c7ed87c0dc38412863fc0dcdf07c5654a451b0f05b0e814c50028218b7",
+  "encoding_used": "utf-8-sig",
+  "delimiter": ",",
+  "encoding_note": "Auto mode is a heuristic. Confirm the decoded language.",
+  "before": {
+    "rows": 6,
+    "columns": 5,
+    "exact_duplicate_rows": 1,
+    "blank_rows": 2,
+    "ragged_records": [],
+    "duplicate_headers": [],
+    "blank_headers": [],
+    "cells_with_outer_whitespace": 2,
+    "formula_like_cells": 1
+  },
+  "after": {
+    "rows": 3,
+    "columns": 5,
+    "exact_duplicate_rows": 0,
+    "blank_rows": 0,
+    "ragged_records": [],
+    "duplicate_headers": [],
+    "blank_headers": [],
+    "cells_with_outer_whitespace": 0,
+    "formula_like_cells": 0
+  },
+  "totals_before": {
+    "金额": {
+      "valid_number_sum": "26.50",
+      "invalid_records": [],
+      "complete": true
+    }
+  },
+  "totals_after": {
+    "金额": {
+      "valid_number_sum": "23.30",
+      "invalid_records": [],
+      "complete": true
+    }
+  },
+  "options": {
+    "trim": true,
+    "drop_empty": true,
+    "dedupe": true,
+    "excel_safe": true
+  },
+  "journal": [
+    {
+      "source_record": 2,
+      "action": "edit",
+      "before": [
+        "000101",
+        "013800000001",
+        " 示例甲 ",
+        "12.10",
+        " 普通订单 "
+      ],
+      "after": [
+        "000101",
+        "013800000001",
+        "示例甲",
+        "12.10",
+        "普通订单"
+      ]
+    },
+    {
+      "source_record": 4,
+      "action": "deduplicate",
+      "before": [
+        "000102",
+        "013800000002",
+        "示例乙",
+        "3.20",
+        "重复示例"
+      ]
+    },
+    {
+      "source_record": 5,
+      "action": "drop_empty",
+      "before": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "source_record": 6,
+      "action": "edit",
+      "before": [
+        "000103",
+        "013800000003",
+        "示例丙",
+        "8.00",
+        "=1+1"
+      ],
+      "after": [
+        "000103",
+        "013800000003",
+        "示例丙",
+        "8.00",
+        "'=1+1"
+      ]
+    },
+    {
+      "source_record": 7,
+      "action": "drop_empty",
+      "before": []
+    }
+  ],
+  "lineage": [
+    {
+      "source_record": 2,
+      "output_record": 2
+    },
+    {
+      "source_record": 3,
+      "output_record": 3
+    },
+    {
+      "source_record": 6,
+      "output_record": 4
+    }
+  ],
+  "output_headers": [
+    "订单号",
+    "手机号",
+    "客户",
+    "金额",
+    "备注"
+  ]
+}
